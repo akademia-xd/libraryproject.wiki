@@ -5,8 +5,11 @@ Wybacznie że na razie jest tutaj trochę mało informacji, ale sukcesywnie będ
 Tutaj będą się znajdowały wszystkie informacje o projekcie książkowym.
 
 [PUA project by panda](https://twitter.com/PUAPanda)
+
 [SEO project and linking](http://firma.likala.com/dofollow)
+
 [darmowe autostrady project](https://www.facebook.com/DarmoweAutostrady)
+
 [likala *LKL* project](http://likala.com)
 
 Enjoy!
